@@ -9,4 +9,3 @@ console.log(typeof(newStr),newStr);
 let bool=" "
 newBool=Boolean(bool)
 console.log(typeof(newBool),newBool);
-
